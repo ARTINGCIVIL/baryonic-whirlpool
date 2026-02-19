@@ -18,3 +18,10 @@
     "eslint-config-next": "16.1.6"
   }
 }
+{
+  "name": "mi-extension",
+  "version": "1.0.0",
+  "extensionDependencies": [
+    "vscode.git"
+  ]
+}
